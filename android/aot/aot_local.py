@@ -952,7 +952,7 @@ def main(argv=None):
                    "--boot", str(staged), "--game-dir", str(game), "--so", str(so),
                    "--stats", str(aot / "compile.txt"), "--jobs", str(compile_jobs),
                    "--shards", str(args.shards), "--target", "aarch64",
-                   "--host", "armv8-a", *guest_flags, *cpu_flags, "--no-nice",
+                   "--host", "armv8.2", *guest_flags, *cpu_flags, "--no-nice",
                    "--progress", "--resume"]
         if args.bundle_dir:
             command += ["--bundle-dir", str(args.bundle_dir)]
