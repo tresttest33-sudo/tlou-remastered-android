@@ -10,7 +10,7 @@ spec.loader.exec_module(reuse)
 class LauncherReuseTests(unittest.TestCase):
     def test_v021_always_requires_full_native_release_even_for_launcher_only_changes(self):
         gradle=(reuse.ROOT/"android-launcher/app/build.gradle").read_text()
-        self.assertIn("versionName '0.2.1'",gradle)
+        self.assertIn("versionName '0.2.2'",gradle)
         for change in ("android/bionic/reuse_apk.py",
                        "android/tlou_patches.py",
                        "android-launcher/app/src/main/java/io/github/chucklesb/tlouremastered/PortMenu.java",
