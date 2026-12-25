@@ -50,8 +50,8 @@ android {
         // Android 10/11 allow execution of extracted native payload in app-private files
         // for legacy target SDK. Keep separate from SDK version for compilation.
         targetSdk 28
-        versionCode 201
-        versionName '0.2.1'
+        versionCode 202
+        versionName '0.2.2'
     }
     // Debug builds use the machine's debug keystore. Release builds use the
     // project's release keystore; without its credentials the APK stays unsigned.
