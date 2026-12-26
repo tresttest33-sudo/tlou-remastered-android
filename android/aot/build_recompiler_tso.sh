@@ -5,7 +5,7 @@ set -Eeuo pipefail
 trap 'echo "TLOU AOT compiler build failed at $LINENO: $BASH_COMMAND" >&2' ERR
 cd "$(dirname "$0")/../.."
 root=$PWD
-pin=6ebb33b0c729a3942fddaa03965360c699d7d900
+pin=bd916ea
 tool="$root/.local-deps/bb-recomp-tlou"
 ndk="${ANDROID_NDK_HOME:-${ANDROID_HOME:-/usr/local/lib/android/sdk}/ndk/29.0.14206865}"
 export BB_NDK="$ndk"
@@ -17,7 +17,7 @@ test -x "$ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang"
 mkdir -p "$tool"
 if [[ ! -d "$tool/.git" ]]; then
   git -C "$tool" init -q
-  git -C "$tool" remote add origin https://github.com/ducvd89/Bloodborne-android-rebuild-tool.git
+  git -C "$tool" remote add origin https://github.com/tresttest33-sudo/Bloodborne-android-rebuild-tool.git
 fi
 git -C "$tool" fetch --depth=1 origin "$pin"
 git -C "$tool" checkout --detach -f FETCH_HEAD
